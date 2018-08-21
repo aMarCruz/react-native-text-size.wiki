@@ -10,8 +10,8 @@ The use of 'sans-serif' as fontFamily will render "Roboto" by default, but it wi
 
 The units for `width` and `letterSpacing` are [SP](https://developer.android.com/guide/topics/resources/more-resources#Dimension)s, so that you can apply `allowFontScaling` at your convenience.
 
-Key        | fontFamily    | fontSize | letterSpacing\*
----------- | ----------------- | ---- | --------------
+Key        | fontFamily    | fontSize  | letterSpacing\*
+---------- | ----------------- | :---: | :------------:
 h1         | sans-serif-light  | 96   | -1.5
 h2         | sans-serif-light  | 60   | -0.5
 h3         | sans-serif        | 48   | 0
@@ -37,8 +37,8 @@ The resulting info is obtained dynamically from the iOS UIKit merged with unscal
 Each key has an [`UIFontTextStyle`](https://developer.apple.com/documentation/uikit/uifonttextstyle?language=objc) equivalent:
 
 Key         | fontSize | letterSpacing | UIFontTextStyle constant
------------ | -------- |  ------------ | ------------------------
-largeTitle  |   34     |     0.374     | `UIFontTextStyleLargeTitle`   // added in iOS 11
+----------- | :------: | :-----------: | ------------------------
+largeTitle  |   34     |     0.374     | `UIFontTextStyleLargeTitle`
 title1      |   28     |     0.364     | `UIFontTextStyleTitle1`
 title2      |   22     |     0.352     | `UIFontTextStyleTitle2`
 title3      |   20     |     0.38      | `UIFontTextStyleTitle3`
@@ -49,3 +49,5 @@ subhead     |   15     |    -0.24      | `UIFontTextStyleSubheadline`
 footnote    |   13     |    -0.78      | `UIFontTextStyleFootnote`
 caption1    |   12     |     0.0       | `UIFontTextStyleCaption1`
 caption2    |   11     |     0.066     | `UIFontTextStyleCaption2`
+
+**NOTE:** `largeTitle` was added in iOS 11, so it is omitted in lower versions.
