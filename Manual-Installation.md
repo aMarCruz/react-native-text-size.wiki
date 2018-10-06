@@ -7,7 +7,7 @@
 
 ### Android
 
-1. Open up `android/app/src/main/java/[...]/MainActivity.java`
+1. Open up `android/app/src/main/java/[...]/MainApplication.java`
     - Add `import com.github.amarcruz.rntextsize.RNTextSizePackage;` to the imports at the top of the file
     - Add `new RNTextSizePackage()` to the list returned by the `getPackages()` method
 
