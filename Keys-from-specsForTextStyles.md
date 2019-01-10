@@ -10,23 +10,25 @@ The use of 'sans-serif' as fontFamily will render "Roboto" by default, but it wi
 
 The units for `width` and `letterSpacing` are [SP](https://developer.android.com/guide/topics/resources/more-resources#Dimension)s, so that you can apply `allowFontScaling` at your convenience.
 
-Key        | fontFamily    | fontSize  | letterSpacing\*
----------- | ----------------- | :---: | :------------:
-h1         | sans-serif-light  | 96   | -1.5
-h2         | sans-serif-light  | 60   | -0.5
-h3         | sans-serif        | 48   | 0
-h4         | sans-serif        | 34   | 0.25
-h5         | sans-serif        | 24   | 0
-h6         | sans-serif-medium | 20   | 0.15
-subtitle1  | sans-serif        | 16   | 0.15
-subtitle2  | sans-serif-medium | 14   | 0.1
-body1      | sans-serif        | 16   | 0.5
-body2      | sans-serif        | 14   | 0.25
-button     | sans-serif-medium | 14   | 0.75
-caption    | sans-serif        | 12   | 0.4
-overline   | sans-serif        | 10   | 1.5
+Key        | fontFamily    | fontSize  | letterSpacing\* | textTransform\*\*
+---------- | ----------------- | :---: | :-------------: | ---------------
+h1         | sans-serif-light  | 96   | -1.5             |
+h2         | sans-serif-light  | 60   | -0.5             |
+h3         | sans-serif        | 48   | 0                |
+h4         | sans-serif        | 34   | 0.25             |
+h5         | sans-serif        | 24   | 0                |
+h6         | sans-serif-medium | 20   | 0.15             |
+subtitle1  | sans-serif        | 16   | 0.15             |
+subtitle2  | sans-serif-medium | 14   | 0.1              |
+body1      | sans-serif        | 16   | 0.5              |
+body2      | sans-serif        | 14   | 0.25             |
+button     | sans-serif-medium | 14   | 0.75             | uppercase
+caption    | sans-serif        | 12   | 0.4              |
+overline   | sans-serif        | 10   | 1.5              | uppercase
 
 \* `letterSpacing` is included if running React Native v0.55 or later, but it only applies on devices with API 21 or later.
+
+\*\* `textTransform` is undefined for React Native prior to v0.56
 
 _Note: The Material Design guide determines that both, 'button' and 'overline' text must be uppercase, but the `textTransform` property is not supported in RN for Android, so it is excluded._
 
